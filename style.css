@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,700&display=swap');
+* {
+    font-family:Montserrat;
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+header{
+    background-color: whitesmoke;
+}
+ .navlink{
+   color: black;
+   cursor:pointer;
+   scroll-behavior: smooth;
+}
+ul{
+list-style: none;    l
+}
+a{
+    text-decoration: none;
+}
+header .navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+header .navbar .navmenu{
+    display: flex;
+    align-items:center;
+}
+.navbar .navmenu{
+    display: flex;
+    gap: 15px;
+}
+.hero {
+    background-image: url(./pexels-pixabay-327482.jpg);
+    height: 500px;
+    width: auto;
+}
+main .hero{
+    color: whitesmoke;
+    padding-left: 3%;
+    padding-top: 20%;
+    padding-bottom: 20%;
+    padding-right: 50%;
+    
+  
+   
+}
+main .hero .herocon{
+    font-size: 25px;
+    padding-bottom: 2%;
+    height: fit-content;
+    width:fit-content;
+}
+main .hero .herodet{
+    padding-right: 30%;
+}
+img{
+  width: 500px;
+  height: 500px;
+  padding:3%;
+  sh
+  
+} 
+ .h{
+    display: flex;
+    font-size: 20px;
+    align-items: center;
+    gap: 10px;px;
+}
+.details{
+    padding:0%;
+    padding-right: 10%;
+}
+main .why{
+    background-color: whitesmoke
+}
+ main .button{
+    height:20px; 
+    width:100px; 
+    margin: -20px -50px;
+    position:relative;
+    top:50%; 
+    left:50%;
+    padding-bottom: 0%;
+
+    
+
